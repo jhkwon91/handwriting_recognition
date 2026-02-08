@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handwriting Recognition System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Handwriting Recognition System</h1>
+        <p>Draw a digit (0-9) in the canvas below and click "Recognize" to identify it.</p>
+        
+        <div class="canvas-container">
+            <canvas id="drawingCanvas" width="280" height="280"></canvas>
+        </div>
+        
+        <div class="controls">
+            <button id="clearBtn">Clear</button>
+            <button id="recognizeBtn">Recognize</button>
+        </div>
+        
+        <div class="result">
+            <h2>Result: <span id="prediction">-</span></h2>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/sketch.js') }}"></script>
+</body>
+</html>

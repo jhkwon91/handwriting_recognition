@@ -1,0 +1,28 @@
+# Environments
+.venv/
+new_venv/
+new_venv2/
+**/venv/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Trained models
+*.h5
+
+# Training artifacts
+*.png
+
+# Data
+**/processed/
+
+# Uploads
+**/uploads/
+
+# Temporary files
+CLAUDE.md
+fix_explanation.md
+
+# OS generated files
+.DS_Store
